@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Icann ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+<!-- OPENING -->
+<div id="opening">
+
+    <div class="glass">
+
+        <h3>💌 A Special Gift For</h3>
+
+        <h1>ICAANN ❤️</h1>
+
+        <p>From Your Bini Emor Cantik</p>
+
+        <button id="openGift">
+            🎁 Tap To Open My Gift
+        </button>
+
+        <small>Made with Love ❤️</small>
+
+    </div>
+
+</div>
+
+<!-- Musik -->
+<audio id="music" loop>
+    <source src="LANY - you! (official video)(4).mp3" type="audio/mpeg">
+</audio>
+
+<!-- Canvas Confetti -->
+<canvas id="confetti"></canvas>
+overflow:hidden;
+background:#000;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+.slider{
+display:flex;
+width:800vw;
+height:100vh;
+transition:transform .6s ease;
+}
+
+.slide{
+width:100vw;
+height:100vh;
+flex-shrink:0;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#fff;
+}
+
+.slide img{
+width:100%;
+height:100%;
+object-fit:contain;
+background:white;
+}
+
+button{
+position:fixed;
+top:50%;
+transform:translateY(-50%);
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+font-size:30px;
+background:rgba(255,255,255,.8);
+cursor:pointer;
+z-index:10;
+}
+
+.prev{
+left:15px;
+}
+
+.next{
+right:15px;
+}
+
+.indicator{
+position:fixed;
+bottom:20px;
+left:50%;
+transform:translateX(-50%);
+color:white;
+font-size:18px;
+background:rgba(0,0,0,.4);
+padding:8px 20px;
+border-radius:30px;
+}
+
+@media(max-width:768px){
+
+.slide img{
+object-fit:contain;
+}
+
+button{
+width:45px;
+height:45px;
+font-size:22px;
+}
+
+}
+</style>
+
+</head>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script>
+
+function startConfetti(){
+
+let duration=7000;
+
+let end=Date.now()+duration;
+
+(function frame(){
+
+confetti({
+
+particleCount:6,
+
+angle:60,
+
+spread:70,
+
+origin:{x:0}
+
+});
+
+confetti({
+
+particleCount:6,
+
+angle:120,
+
+spread:70,
+
+origin:{x:1}
+
+});
+
+if(Date.now()<end){
+
+requestAnimationFrame(frame);
+
+}
+
+})();
+
+}
+
+function stopConfetti(){}
+
+<div class="slider-container">
+
+    <div class="slider" id="slider">
+
+        <div class="slide active">
+            <img src="WhatsApp Image 2026-07-04 at 13.29.52(1).jpeg">
+        </div>
+
+        <div class="slide">
+            <img src="WhatsApp Image 2026-07-04 at 13.30.17(1).jpeg">
+        </div>
+
+        <div class="slide">
+            <img src="WhatsApp Image 2026-07-04 at 13.30.39(1).jpeg">
+        </div>
+
+        <div class="slide">
+            <img src="WhatsApp Image 2026-07-04 at 13.30.48(1).jpeg">
+        </div>
+
+        <div class="slide">
+            <img src="WhatsApp Image 2026-07-04 at 13.31.01(1).jpeg">
+        </div>
+
+        <div class="slide">
+            <img src="WhatsApp Image 2026-07-04 at 13.31.16(1).jpeg">
+        </div>
+
+        <div class="slide">
+            <img src="WhatsApp Image 2026-07-04 at 13.31.30(1).jpeg">
+        </div>
+
+        <div class="slide">
+            <img src="WhatsApp Image 2026-07-04 at 13.31.41(1).jpeg">
+        </div>
+
+    </div>
+
+    <button id="prev">&#10094;</button>
+    <button id="next">&#10095;</button>
+
+</div>
+</script>
+<body>
+    <!-- Background Animasi -->
+<div class="animated-bg"></div>
+
+<!-- Bubble -->
+<div id="bubbles"></div>
+
+<!-- Hearts -->
+<div id="hearts"></div>
+
+<!-- Stars -->
+<div id="stars"></div>
+
+<audio id="music" autoplay loop>
+<source src="LANY - you! (official video).mp3" type="audio/mpeg">
+</audio>
+
+<div class="slider" id="slider">
+
+<div class="slide">
+<img src="foto.jpg1.jpeg" alt="foto pertama">
+</div>
+
+<div class="slide">
+<img src="foto.jpg2.jpeg" alt="foto kedua">
+</div>
+
+<div class="slide">
+<img src="foto.jpg3.jpeg" alt="foto ketiga">
+</div>
+
+<div class="slide">
+<img src="foto.jpg4.jpeg" alt="foto keempat">
+</div>
+
+<div class="slide">
+<img src="foto.jpg5.jpeg" alt="foto kelima">
+</div>
+
+<div class="slide">
+<img src="foto.jpg6.jpeg" alt="foto keenam">
+</div>
+
+<div class="slide">
+<img src="foto.jpg7.jpeg" alt="foto ketujuh">
+</div>
+
+<div class="slide">
+<img src="foto.jpg8.jpeg" alt="foto kedelapan">
+
+<!-- =========================
+ENDING
+========================= -->
+
+<div id="ending">
+
+    <div class="ending-card">
+
+        <h1>🎂 Happy Birthday My Love ❤️</h1>
+
+        <p>
+
+        Thank you for coming into my life.
+
+        <br><br>
+
+        I hope we'll always be together forever.
+
+        <br><br>
+
+        I Love You Moreee ❤️
+
+        </p>
+
+        <button id="replay">
+
+            💖 Watch Again
+
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+<button class="prev">&#10094;</button>
+<button class="next">&#10095;</button>
+
+<div class="indicator" id="indicator">
+1 / 8
+</div>
+
+<script>
+
+const slider=document.getElementById("slider");
+const slides=document.querySelectorAll(".slide");
+const indicator=document.getElementById("indicator");
+
+let index=0;
+
+function update(){
+
+slider.style.transform=`translateX(-${index*100}vw)`;
+
+indicator.innerHTML=(index+1)+" / "+slides.length;
+
+}
+
+document.querySelector(".next").onclick=()=>{
+
+if(index<slides.length-1){
+index++;
+update();
+}
+
+}
+
+document.querySelector(".prev").onclick=()=>{
+
+if(index>0){
+index--;
+update();
+}
+
+}
+
+let startX=0;
+
+document.addEventListener("touchstart",(e)=>{
+startX=e.touches[0].clientX;
+});
+
+document.addEventListener("touchend",(e)=>{
+
+let endX=e.changedTouches[0].clientX;
+
+if(startX-endX>50){
+
+if(index<slides.length-1){
+index++;
+update();
+}
+
+}
+
+if(endX-startX>50){
+
+if(index>0){
+index--;
+update();
+}
+
+}
+
+});
+
+document.addEventListener("keydown",(e)=>{
+
+if(e.key=="ArrowRight"){
+
+if(index<slides.length-1){
+index++;
+update();
+}
+
+}
+
+if(e.key=="ArrowLeft"){
+
+if(index>0){
+index--;
+update();
+}
+
+}
+
+});
+
+const audio=document.getElementById("music");
+
+window.addEventListener("load",()=>{
+
+audio.play().catch(()=>{
+
+document.body.addEventListener("click",()=>{
+audio.play();
+},{once:true});
+
+});
+
+});
+
+</script>
+
+<div id="ending">
+
+    <div class="ending-card">
+
+        <h1>🎂 Happy Birthday My Love ❤️</h1>
+
+        <p>
+
+            Thank you for coming into my life.
+            <br><br>
+
+            I hope we'll always be together forever.
+            <br><br>
+
+            I Love You Moreee ❤️
+
+        </p>
+
+        <button id="replay">
+            💖 Watch Again
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
